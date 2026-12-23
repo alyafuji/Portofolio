@@ -254,12 +254,36 @@
     </section>
 
     <footer>
-
         <p>
             © 2026 Alya Fuji Insani. All rights reserved.
         </p>
-
     </footer>
+
+    <!-- SCROLL ANIMATION -->
+    <script>
+    document.addEventListener("DOMContentLoaded", () => {
+        const elements = document.querySelectorAll(
+            "#home > div, #home > img, section > h2, #skills > div, #experience > article, .project-card, #contact > *"
+        );
+
+        elements.forEach(element => {
+            element.classList.add("reveal");
+        });
+
+        const observer = new IntersectionObserver(entries => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add("visible");
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, {
+            threshold: 0.12
+        });
+
+        elements.forEach(element => observer.observe(element));
+    });
+    </script>
 
 </body>
 </html>
