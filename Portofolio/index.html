@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alya | Personal Portfolio & Bento Space</title>
+    
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Plus+Jakarta+Sans:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { 
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        mono: ['Fira Code', 'monospace']
+                    },
+                    colors: {
+                        pastel: {
+                            bg: '#FDF2F8',       
+                            pink: '#FBCFE8',     
+                            green: '#A7F3D0',   
+                            greenLight: '#ECFDF5',
+                            dark: '#1E293B',  
+                            card: '#FFFFFF'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-pastel-bg text-pastel-dark font-sans antialiased selection:bg-pastel-pink">
+
+    
+    <header id="navbar" class="fixed top-0 left-0 right-0 z-50 py-4 transition-all duration-300 bg-pastel-bg/80 backdrop-blur-md border-b-2 border-pastel-dark/10">
+        <div class="max-w-6xl mx-auto px-6 flex justify-between items-center">
+            
+            <a href="#hero-bento" class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-pastel-pink text-pastel-dark font-black flex items-center justify-center border-2 border-pastel-dark shadow-[3px_3px_0px_0px_#1E293B]">
+                    A
+                </div>
+                <div>
+                    <span class="font-black tracking-tight text-lg block leading-none">ALYA</span>
+                    <span class="text-[10px] font-extrabold text-emerald-600 flex items-center gap-1 mt-0.5">
+                        <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span> UNNES '24
+                    </span>
+                </div>
+            </a>
+
+            <nav class="hidden md:flex items-center gap-6 text-sm font-extrabold">
+                <a href="#hero-bento" class="hover:text-pink-600 transition-colors">About</a>
+                <a href="#education" class="hover:text-pink-600 transition-colors">Pendidikan</a>
+                <a href="#skills" class="hover:text-pink-600 transition-colors">Keahlian</a>
+                <a href="#organisasi" class="hover:text-pink-600 transition-colors">Organisasi</a>
+                <a href="#kepanitiaan" class="hover:text-pink-600 transition-colors">Kepanitiaan</a>
+                <a href="#volunteer" class="hover:text-pink-600 transition-colors">Volunteer</a>
+                <a href="#projects" class="hover:text-pink-600 transition-colors">Proyek</a>
+            </nav>
+
+            <a href="#contact" class="hidden md:inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-pastel-green border-2 border-pastel-dark font-black text-xs tracking-wide shadow-[3px_3px_0px_0px_#1E293B] hover:translate-x-0.5 hover:translate-y-0.5 hover:shadow-none transition-all">
+                Mari Koneksi!
+            </a>
+
+            <button id="menu-btn" class="md:hidden p-2 rounded-lg border-2 border-pastel-dark bg-white shadow-[2px_2px_0px_0px_#1E293B]">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b-2 border-pastel-dark px-6 py-4 mt-2">
+            <div class="flex flex-col gap-3 font-extrabold text-sm">
+                <a href="#hero-bento" class="mobile-nav-link py-1">About</a>
+                <a href="#education" class="mobile-nav-link py-1">Pendidikan</a>
+                <a href="#skills" class="mobile-nav-link py-1">Keahlian</a>
+                <a href="#organisasi" class="mobile-nav-link py-1">Organisasi</a>
+                <a href="#kepanitiaan" class="mobile-nav-link py-1">Kepanitiaan</a>
+                <a href="#volunteer" class="mobile-nav-link py-1">Volunteer</a>
+                <a href="#projects" class="mobile-nav-link py-1">Proyek</a>
+                <a href="#contact" class="mobile-nav-link py-1 text-pink-600">Mari Ngobrol ✍️</a>
+            </div>
+        </div>
+    </header>
+
+    
+    <section id="hero-bento" class="pt-28 pb-16 min-h-screen flex items-center">
+        <div class="max-w-6xl mx-auto px-6 w-full">
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-4">
+                
+                
+                <div class="md:col-span-2 lg:col-span-3 p-6 sm:p-8 rounded-3xl bg-white border-3 border-pastel-dark shadow-[6px_6px_0px_0px_#1E293B] flex flex-col justify-between reveal">
+                    <div class="space-y-4">
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 rounded-full bg-pastel-pink border-2 border-pastel-dark text-[11px] font-black shadow-[2px_2px_0px_0px_#1E293B]">
+                                👋 Hello, Everyone!
+                            </span>
+                            <span class="px-3 py-1 rounded-full bg-pastel-green border-2 border-pastel-dark text-[11px] font-black text-slate-800 shadow-[2px_2px_0px_0px_#1E293B]">
+                                🎓 Undergraduate Information Systems, UNNES
+                            </span>
+                        </div>
+
+                        <h1 class="text-4xl sm:text-5xl font-black text-pastel-dark leading-tight">
+                            Hi, I'm <span class="bg-pastel-pink px-3 py-0.5 rounded-xl border-2 border-pastel-dark inline-block rotate-[-1deg]">Alya Fuji Insani</span>
+                        </h1>
+
+                        <p class="text-xs sm:text-sm font-semibold text-slate-700 leading-relaxed max-w-2xl">
+                            Information Systems student at Universitas Negeri Semarang with interests in technology, digital projects, UI/UX design, and organizational activities.
+                        </p>
+                    </div>
+
+                    <div class="pt-6 flex flex-wrap gap-3">
+                        <a href="#projects" class="px-5 py-2.5 rounded-xl bg-pastel-dark text-white border-2 border-pastel-dark text-xs font-black shadow-[3px_3px_0px_0px_#FBCFE8] hover:translate-x-0.5 hover:translate-y-0.5 hover:shadow-none transition-all flex items-center gap-1.5">
+                            Lihat Karya <i data-lucide="arrow-down-right" class="w-4 h-4"></i>
+                        </a>
+                        <a href="#organisasi" class="px-5 py-2.5 rounded-xl bg-pastel-green text-pastel-dark border-2 border-pastel-dark text-xs font-black shadow-[3px_3px_0px_0px_#1E293B] hover:translate-x-0.5 hover:translate-y-0.5 hover:shadow-none transition-all">
+                            Pengalaman
+                        </a>
+                    </div>
+                </div>
+
+                
+                <div class="md:col-span-1 lg:col-span-1 p-4 rounded-3xl bg-pastel-pink border-3 border-pastel-dark shadow-[6px_6px_0px_0px_#1E293B] flex flex-col items-center justify-between reveal delay-100">
+                    <div class="w-full h-48 sm:h-56 rounded-2xl border-2 border-pastel-dark overflow-hidden bg-white relative">
+<img src="assets/profil.jpeg" 
+     class="w-full h-full object-cover object-[center_65%]"
+     alt="Alya Profile">
+                             <span class="absolute bottom-2 right-2 px-2.5 py-0.5 rounded-full bg-white border-2 border-pastel-dark text-[10px] font-black shadow-[2px_2px_0px_0px_#1E293B]">
+                            Semarang
+                        </span>
+                    </div>
+                    <div class="w-full text-center pt-3">
+                        <span class="text-xs font-black uppercase text-pastel-dark">Digital Business and Technology Enthusiast</span>
+                    </div>
+                </div>
+
+        <div class="md:col-span-2 lg:col-span-3 p-6 sm:p-8 rounded-3xl bg-pastel-pink/40 border-3 border-pastel-dark shadow-[6px_6px_0px_0px_#1E293B] flex flex-col justify-between reveal">
+
+            <div class="space-y-3">
+                <div class="flex items-center gap-2">
+                    <span class="px-3 py-1 rounded-full bg-white border-2 border-pastel-dark text-[11px] font-black shadow-[2px_2px_0px_0px_#1E293B]">
+                        About Me
+                    </span>
+                </div>
+
+                <h3 class="text-xl font-black text-pastel-dark">
+                    Passionate about UI/UX & Web Development
+                </h3>
+
+                <p class="text-xs sm:text-sm font-semibold text-slate-700 leading-relaxed">
+                    Fokus menciptakan antarmuka digital yang estetik, responsif, dan nyaman digunakan. Aktif dalam berbagai kegiatan organisasi mahasiswa dan kepanitiaan di lingkungan kampus Sistem Informasi UNNES.
+                </p>
+            </div>
+
+            <div class="pt-4 flex flex-wrap gap-2 text-[11px] font-extrabold">
+                <span class="px-3 py-1 rounded-xl bg-white border-2 border-pastel-dark shadow-[2px_2px_0px_0px_#1E293B]">
+                    🎨 UI/UX Design
+                </span>
+
+                <span class="px-3 py-1 rounded-xl bg-white border-2 border-pastel-dark shadow-[2px_2px_0px_0px_#1E293B]">
+                    💻 Front-End
+                </span>
+
+                <span class="px-3 py-1 rounded-xl bg-white border-2 border-pastel-dark shadow-[2px_2px_0px_0px_#1E293B]">
+                    👥 Organization
+                </span>
+            </div>
+
+        </div>
+
+                <div class="md:col-span-1 lg:col-span-1 p-5 rounded-3xl bg-pastel-green border-3 border-pastel-dark shadow-[6px_6px_0px_0px_#1E293B] flex flex-col justify-between space-y-4 reveal delay-100">
+                    <div class="space-y-2">
+                        <span class="text-xs font-black uppercase text-slate-800">Key Roles</span>
+                        <div class="flex flex-wrap gap-1.5 text-[10px] font-black">
+                            <span class="px-2 py-1 rounded-lg bg-white border border-pastel-dark">Kadiv Sosmas</span>
+                            <span class="px-2 py-1 rounded-lg bg-white border border-pastel-dark">Vice PR Coord</span>
+                            <span class="px-2 py-1 rounded-lg bg-white border border-pastel-dark">Steering Comm.</span>
+                        </div>
+                    </div>
+
+ <div class="pt-3 border-t-2 border-pastel-dark/20 flex items-center justify-between">
+
+    <!-- LinkedIn -->
+    <a href="https://www.linkedin.com/in/alya-fuji"
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="LinkedIn"
+       class="w-9 h-9 rounded-xl bg-white border-2 border-pastel-dark flex items-center justify-center shadow-[2px_2px_0px_0px_#1E293B] hover:translate-x-0.5 hover:translate-y-0.5 hover:shadow-none transition-all">
+        <img src="assets/linkedin.png" 
+     alt="LinkedIn" 
+     class="w-5 h-5 object-contain">
+    </a>
+
+    <!-- Email -->
+    <a href="mailto:alyapujil12@gmail.com"
+       aria-label="Email"
+       class="w-9 h-9 rounded-xl bg-white border-2 border-pastel-dark flex items-center justify-center shadow-[2px_2px_0px_0px_#1E293B] hover:translate-x-0.5 hover:translate-y-0.5 hover:shadow-none transition-all">
+        <img src="assets/email.png" 
+     alt="Email" 
+     class="w-5 h-5 object-contain">
+    </a>
+
+    <!-- Instagram -->
+    <a href="https://www.instagram.com/alyafuji_"
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="Instagram"
+       class="w-9 h-9 rounded-xl bg-white border-2 border-pastel-dark flex items-center justify-center shadow-[2px_2px_0px_0px_#1E293B] hover:translate-x-0.5 hover:translate-y-0.5 hover:shadow-none transition-all">
+        <img src="assets/instagram.png" 
+     alt="Instagram" 
+     class="w-5 h-5 object-contain">
+    </a>
+
+    <!-- GitHub -->
+    <a href="https://github.com/alyafuji"
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="GitHub"
+       class="w-9 h-9 rounded-xl bg-white border-2 border-pastel-dark flex items-center justify-center shadow-[2px_2px_0px_0px_#1E293B] hover:translate-x-0.5 hover:translate-y-0.5 hover:shadow-none transition-all">
+        <img src="assets/github.png" 
+     alt="GitHub" 
+     class="w-5 h-5 object-contain">
+    </a>
+
+</div>
+
+        </div>
+    </section>
+
+    
+    <section id="education" class="py-16 border-t-2 border-pastel-dark bg-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center space-y-3 mb-10 reveal">
+                <span class="px-3 py-1 rounded-full bg-pastel-pink border-2 border-pastel-dark text-xs font-black shadow-[2px_2px_0px_0px_#1E293B]">
+                    EDUCATION
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-black text-pastel-dark">Pendidikan</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="p-6 rounded-2xl bg-pastel-bg border-2 border-pastel-dark shadow-[5px_5px_0px_0px_#1E293B] space-y-2 reveal">
+                    <div class="flex items-center justify-between">
+                        <span class="px-2.5 py-0.5 rounded-full bg-pastel-pink border-2 border-pastel-dark text-[10px] font-black">2024 – Present</span>
+                        <i data-lucide="graduation-cap" class="w-5 h-5 text-pastel-dark"></i>
+                    </div>
+                    <h3 class="text-lg font-black text-pastel-dark">Universitas Negeri Semarang</h3>
+                    <p class="text-xs font-bold text-pink-700">S1 Sistem Informasi</p>
+                    <p class="text-xs font-semibold text-slate-600 leading-relaxed pt-1">
+                        Fokus pada sistem informasi, desain UI/UX, pengembangan web front-end, dan manajemen organisasi.
+                    </p>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-pastel-bg border-2 border-pastel-dark shadow-[5px_5px_0px_0px_#1E293B] space-y-2 reveal delay-100">
+                    <div class="flex items-center justify-between">
+                        <span class="px-2.5 py-0.5 rounded-full bg-pastel-green border-2 border-pastel-dark text-[10px] font-black">2021 – 2024</span>
+                        <i data-lucide="school" class="w-5 h-5 text-pastel-dark"></i>
+                    </div>
+                    <h3 class="text-lg font-black text-pastel-dark">SMA Negeri 1 Cilegon</h3>
+                    <p class="text-xs font-bold text-emerald-800">Siswa</p>
+                    <p class="text-xs font-semibold text-slate-600 leading-relaxed pt-1">
+                        Pendidikan menengah atas dengan fokus pada fondasi akademis dan keaktifan organisasi.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="skills" class="py-16 border-t-2 border-pastel-dark bg-pastel-bg">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center space-y-3 mb-10 reveal">
+                <span class="px-3 py-1 rounded-full bg-pastel-green border-2 border-pastel-dark text-xs font-black shadow-[2px_2px_0px_0px_#1E293B]">
+                    KEAHLIAN
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-black text-pastel-dark">Hard Skills & Soft Skills</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="p-6 rounded-2xl bg-white border-2 border-pastel-dark shadow-[6px_6px_0px_0px_#1E293B] space-y-4 reveal">
+                    <h3 class="text-base font-black border-b-2 border-pastel-dark pb-2 flex items-center gap-2">
+                        Hard Skills & Tools
+                    </h3>
+                    <div class="space-y-3">
+                        <div>
+                            <p class="text-xs font-black text-slate-500 mb-1.5 uppercase">Design</p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="retro-badge bg-pink-100">Figma</span>
+                                <span class="retro-badge bg-pink-100">Wireframing</span>
+                                <span class="retro-badge bg-pink-100">Prototyping</span>
+                                <span class="retro-badge bg-pink-100">Canva</span>
+                            </div>
+                        </div>
+                        <div>
+                            <p class="text-xs font-black text-slate-500 mb-1.5 uppercase">Development</p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="retro-badge bg-emerald-100">HTML5</span>
+                                <span class="retro-badge bg-emerald-100">CSS3</span>
+                                <span class="retro-badge bg-emerald-100">JavaScript</span>
+                                <span class="retro-badge bg-emerald-100">Tailwind CSS</span>
+                            </div>
+                        </div>
+                        <div>
+                            <p class="text-xs font-black text-slate-500 mb-1.5 uppercase">System & Database</p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="retro-badge bg-purple-100">SPK Decision Logic</span>
+                                <span class="retro-badge bg-purple-100">MySQL Dasar</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-white border-2 border-pastel-dark shadow-[6px_6px_0px_0px_#1E293B] space-y-4 reveal delay-100">
+                    <h3 class="text-base font-black border-b-2 border-pastel-dark pb-2 flex items-center gap-2">
+                        Soft Skills & Interpersonal
+                    </h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <div class="p-3 rounded-xl bg-pastel-bg border-2 border-pastel-dark">
+                            <h4 class="font-black text-xs">Problem Solving</h4>
+                            <p class="text-[11px] font-semibold text-slate-600 mt-0.5">Analisis masalah & eksekusi solusi terstruktur.</p>
+                        </div>
+                        <div class="p-3 rounded-xl bg-pastel-bg border-2 border-pastel-dark">
+                            <h4 class="font-black text-xs">Team Leadership</h4>
+                            <p class="text-[11px] font-semibold text-slate-600 mt-0.5">Memimpin divisi & koordinasi program kerja.</p>
+                        </div>
+                        <div class="p-3 rounded-xl bg-pastel-bg border-2 border-pastel-dark">
+                            <h4 class="font-black text-xs"> Public Relations</h4>
+                            <p class="text-[11px] font-semibold text-slate-600 mt-0.5">Komunikasi publik & manajemen kerja sama.</p>
+                        </div>
+                        <div class="p-3 rounded-xl bg-pastel-bg border-2 border-pastel-dark">
+                            <h4 class="font-black text-xs"> Event Administration</h4>
+                            <p class="text-[11px] font-semibold text-slate-600 mt-0.5">Pengelolaan persuratan & kearsipan acara.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="organisasi" class="py-16 border-t-2 border-pastel-dark bg-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="space-y-2 mb-8 reveal">
+                <span class="px-3 py-1 rounded-full bg-pastel-pink border-2 border-pastel-dark text-xs font-black shadow-[2px_2px_0px_0px_#1E293B]">
+                    ORGANISASI
+                </span>
+                <h2 class="text-3xl font-black text-pastel-dark">Pengalaman Organisasi</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="p-6 rounded-2xl bg-pastel-bg border-2 border-pastel-dark shadow-[4px_4px_0px_0px_#1E293B] space-y-2 reveal">
+                    <span class="px-2.5 py-0.5 rounded-full bg-pastel-pink border-2 border-pastel-dark text-[10px] font-black">ORGANISASI</span>
+                    <h3 class="text-lg font-black text-pastel-dark">HIMA Ilkom — Astasae</h3>
+                    <p class="text-xs font-bold text-pink-700">Head of Social Affairs Division (Sosmas)</p>
+                    <p class="text-xs font-semibold text-slate-600 leading-relaxed pt-1">
+                        Lead and coordinate the Social Affairs division, overseeing team collaboration, program planning, and the execution of community-oriented initiatives.
+                    </p>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-pastel-bg border-2 border-pastel-dark shadow-[4px_4px_0px_0px_#1E293B] space-y-2 reveal delay-100">
+                    <span class="px-2.5 py-0.5 rounded-full bg-pastel-pink border-2 border-pastel-dark text-[10px] font-black">ORGANISASI</span>
+                    <h3 class="text-lg font-black text-pastel-dark">HIMA Ilkom — Arcadia</h3>
+                    <p class="text-xs font-bold text-pink-700">Secretary Division</p>
+                    <p class="text-xs font-semibold text-slate-600 leading-relaxed pt-1">
+                        Managed divisional administration, documentation, correspondence, and supported the coordination of division activities.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="kepanitiaan" class="py-16 border-t-2 border-pastel-dark bg-pastel-bg">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="space-y-2 mb-8 reveal">
+                <span class="px-3 py-1 rounded-full bg-pastel-green border-2 border-pastel-dark text-xs font-black shadow-[2px_2px_0px_0px_#1E293B]">
+                    KEPANITIAAN
+                </span>
+                <h2 class="text-3xl font-black text-pastel-dark">Pengalaman Kepanitiaan</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                
+                <div class="p-6 rounded-2xl bg-white border-2 border-pastel-dark shadow-[4px_4px_0px_0px_#1E293B] space-y-2 reveal">
+                    <div class="flex justify-between items-center">
+                        <span class="px-2.5 py-0.5 rounded-full bg-pastel-green border-2 border-pastel-dark text-[10px] font-black">KEPANITIAAN</span>
+                        <span class="text-[10px] font-black text-slate-500">2026</span>
+                    </div>
+                    <h3 class="text-base font-black text-pastel-dark">Interface 2026</h3>
+                    <p class="text-xs font-bold text-emerald-800">Vice Coordinator — Public Relations</p>
+                    <p class="text-xs font-semibold text-slate-600 leading-relaxed">Assisted PR coordination, team supervision, and communication management.</p>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-white border-2 border-pastel-dark shadow-[4px_4px_0px_0px_#1E293B] space-y-2 reveal delay-100">
+                    <div class="flex justify-between items-center">
+                        <span class="px-2.5 py-0.5 rounded-full bg-pastel-green border-2 border-pastel-dark text-[10px] font-black">KEPANITIAAN</span>
+                        <span class="text-[10px] font-black text-slate-500">2026</span>
+                    </div>
+                    <h3 class="text-base font-black text-pastel-dark">Lentera Kasih 2026</h3>
+                    <p class="text-xs font-bold text-emerald-800">Steering Committee</p>
+                    <p class="text-xs font-semibold text-slate-600 leading-relaxed">Supported event direction, committee coordination, and program execution.</p>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-white border-2 border-pastel-dark shadow-[4px_4px_0px_0px_#1E293B] space-y-2 reveal delay-200">
+                    <div class="flex justify-between items-center">
+                        <span class="px-2.5 py-0.5 rounded-full bg-pastel-green border-2 border-pastel-dark text-[10px] font-black">KEPANITIAAN</span>
+                        <span class="text-[10px] font-black text-slate-500">2025</span>
+                    </div>
+                    <h3 class="text-base font-black text-pastel-dark">Technofest 2025</h3>
+                    <p class="text-xs font-bold text-emerald-800">Sponsorship Coordinator</p>
+                    <p class="text-xs font-semibold text-slate-600 leading-relaxed">Managed sponsorship coordination and communication with potential partners.</p>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-white border-2 border-pastel-dark shadow-[4px_4px_0px_0px_#1E293B] space-y-2 reveal">
+                    <div class="flex justify-between items-center">
+                        <span class="px-2.5 py-0.5 rounded-full bg-pastel-green border-2 border-pastel-dark text-[10px] font-black">KEPANITIAAN</span>
+                        <span class="text-[10px] font-black text-slate-500">2025</span>
+                    </div>
+                    <h3 class="text-base font-black text-pastel-dark">Ilkom Mengajar 2025</h3>
+                    <p class="text-xs font-bold text-emerald-800">Equipment Coordinator</p>
+                    <p class="text-xs font-semibold text-slate-600 leading-relaxed">Coordinated event equipment, logistics, and resource distribution.</p>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-white border-2 border-pastel-dark shadow-[4px_4px_0px_0px_#1E293B] space-y-2 reveal delay-100">
+                    <div class="flex justify-between items-center">
+                        <span class="px-2.5 py-0.5 rounded-full bg-pastel-green border-2 border-pastel-dark text-[10px] font-black">KEPANITIAAN</span>
+                        <span class="text-[10px] font-black text-slate-500">2025</span>
+                    </div>
+                    <h3 class="text-base font-black text-pastel-dark">Interface 2025</h3>
+                    <p class="text-xs font-bold text-emerald-800">Public Relations Staff</p>
+                    <p class="text-xs font-semibold text-slate-600 leading-relaxed">Managed event communication and information dissemination.</p>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-white border-2 border-pastel-dark shadow-[4px_4px_0px_0px_#1E293B] space-y-2 reveal delay-200">
+                    <div class="flex justify-between items-center">
+                        <span class="px-2.5 py-0.5 rounded-full bg-pastel-green border-2 border-pastel-dark text-[10px] font-black">KEPANITIAAN</span>
+                        <span class="text-[10px] font-black text-slate-500">2025</span>
+                    </div>
+                    <h3 class="text-base font-black text-pastel-dark">Lentera Kasih & WDB 2025</h3>
+                    <p class="text-xs font-bold text-emerald-800">Secretary Coordinator & Secretary</p>
+                    <p class="text-xs font-semibold text-slate-600 leading-relaxed">Managed documentation, administration, and correspondence.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="volunteer" class="py-16 border-t-2 border-pastel-dark bg-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="space-y-2 mb-8 reveal">
+                <span class="px-3 py-1 rounded-full bg-pastel-pink border-2 border-pastel-dark text-xs font-black shadow-[2px_2px_0px_0px_#1E293B]">
+                    VOLUNTEER
+                </span>
+                <h2 class="text-3xl font-black text-pastel-dark">Pengalaman Volunteer</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="p-6 rounded-2xl bg-pastel-bg border-2 border-pastel-dark shadow-[4px_4px_0px_0px_#1E293B] space-y-2 reveal">
+                    <span class="px-2.5 py-0.5 rounded-full bg-pastel-pink border-2 border-pastel-dark text-[10px] font-black">VOLUNTEER</span>
+                    <h3 class="text-lg font-black text-pastel-dark">Semarang Night Carnival</h3>
+                    <p class="text-xs font-bold text-pink-700">Volunteer Staff</p>
+                    <p class="text-xs font-semibold text-slate-600 leading-relaxed pt-1">
+                        Supported event operations and assisted in ensuring the smooth execution of the cultural event.
+                    </p>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-pastel-bg border-2 border-pastel-dark shadow-[4px_4px_0px_0px_#1E293B] space-y-2 reveal delay-100">
+                    <span class="px-2.5 py-0.5 rounded-full bg-pastel-pink border-2 border-pastel-dark text-[10px] font-black">VOLUNTEER</span>
+                    <h3 class="text-lg font-black text-pastel-dark">Green Generation Indonesia</h3>
+                    <p class="text-xs font-bold text-pink-700">Volunteer Member</p>
+                    <p class="text-xs font-semibold text-slate-600 leading-relaxed pt-1">
+                        Participated in volunteer activities and contributed to environmental and community-oriented initiatives.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="projects" class="py-20 border-t-2 border-pastel-dark bg-pastel-bg">
+        <div class="max-w-6xl mx-auto px-6">
+            
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6 reveal">
+                <div class="space-y-2">
+                    <span class="px-3 py-1 rounded-full bg-pastel-pink border-2 border-pastel-dark text-xs font-black shadow-[2px_2px_0px_0px_#1E293B]">
+                        PORTFOLIO
+                    </span>
+                    <h2 class="text-3xl sm:text-4xl font-black text-pastel-dark">Proyek Pilihan </h2>
+                </div>
+
+                <div id="project-filters" class="flex flex-wrap gap-2">
+                    <button data-filter="all" class="filter-btn active">Semua</button>
+                    <button data-filter="uiux" class="filter-btn">UI/UX Design</button>
+                    <button data-filter="web" class="filter-btn">Web & Sistem</button>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 perspective-container">
+                
+                
+                <div class="project-card reveal" data-category="uiux">
+                    <div class="card-3d rounded-2xl bg-white border-3 border-pastel-dark p-4 shadow-[6px_6px_0px_0px_#1E293B] space-y-3">
+                        <div class="h-48 rounded-xl bg-pastel-pink/30 border-2 border-pastel-dark overflow-hidden relative">
+                            <img src="assets/Relovedable.png" alt="Relovedable" class="w-full h-full object-cover">
+                        </div>
+                        <div class="space-y-2">
+                            <span class="px-2.5 py-0.5 rounded-full bg-pastel-pink border-2 border-pastel-dark text-[10px] font-black">
+                                UI/UX, WEB, & SISTEM
+                            </span>
+                            <h3 class="text-lg font-black text-pastel-dark">Relovedable</h3>
+                            <p class="text-xs font-semibold text-slate-600 leading-relaxed">
+                                Antarmuka e-commerce & thrift dengan tata letak modern dan alur belanja intuitif.
+                            </p>
+                            <div class="pt-2 flex flex-wrap gap-1.5 text-[10px] font-extrabold">
+                                <span class="px-2 py-0.5 rounded bg-slate-100 border border-slate-300">Figma</span>
+                                <span class="px-2 py-0.5 rounded bg-slate-100 border border-slate-300">Databased</span>
+                                <span class="px-2 py-0.5 rounded bg-slate-100 border border-slate-300">UI/UX Design</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="project-card reveal delay-100" data-category="web">
+                    <div class="card-3d rounded-2xl bg-white border-3 border-pastel-dark p-4 shadow-[6px_6px_0px_0px_#1E293B] space-y-3">
+                        <div class="h-48 rounded-xl bg-pastel-green/30 border-2 border-pastel-dark overflow-hidden relative">
+                            <img src="assets/SPK Smartphone.png" alt="SPK Smartphone" class="w-full h-full object-cover">
+                        </div>
+                        <div class="space-y-2">
+                            <span class="px-2.5 py-0.5 rounded-full bg-pastel-green border-2 border-pastel-dark text-[10px] font-black">
+                                WEB & SISTEM
+                            </span>
+                            <h3 class="text-lg font-black text-pastel-dark">SPK Smartphone</h3>
+                            <p class="text-xs font-semibold text-slate-600 leading-relaxed">
+                                Aplikasi web Sistem Pendukung Keputusan merekomendasikan smartphone sesuai kriteria.
+                            </p>
+                            <div class="pt-2 flex flex-wrap gap-1.5 text-[10px] font-extrabold">
+                                <span class="px-2 py-0.5 rounded bg-slate-100 border border-slate-300">HTML/CSS</span>
+                                <span class="px-2 py-0.5 rounded bg-slate-100 border border-slate-300">JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="project-card reveal delay-200" data-category="uiux">
+                    <div class="card-3d rounded-2xl bg-white border-3 border-pastel-dark p-4 shadow-[6px_6px_0px_0px_#1E293B] space-y-3">
+                        <div class="h-48 rounded-xl bg-pastel-pink/30 border-2 border-pastel-dark overflow-hidden relative">
+                            <img src="assets/Ambaness.png" alt="Ambaness" class="w-full h-full object-cover">
+                        </div>
+                        <div class="space-y-2">
+                            <span class="px-2.5 py-0.5 rounded-full bg-pastel-pink border-2 border-pastel-dark text-[10px] font-black">
+                                UI/UX DESIGN
+                            </span>
+                            <h3 class="text-lg font-black text-pastel-dark">Ambaness</h3>
+                            <p class="text-xs font-semibold text-slate-600 leading-relaxed">
+                                Eksplorasi desain antarmuka aplikasi digital yang bersih dan mengutamakan kenyamanan pengguna.
+                            </p>
+                            <div class="pt-2 flex flex-wrap gap-1.5 text-[10px] font-extrabold">
+                                <span class="px-2 py-0.5 rounded bg-slate-100 border border-slate-300">Figma</span>
+                                <span class="px-2 py-0.5 rounded bg-slate-100 border border-slate-300">UI Design</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="contact" class="py-20 border-t-2 border-pastel-dark bg-white">
+        <div class="max-w-4xl mx-auto px-6 text-center space-y-6 reveal">
+            <span class="px-3 py-1 rounded-full bg-pastel-pink border-2 border-pastel-dark text-xs font-black shadow-[2px_2px_0px_0px_#1E293B]">
+                KONTAK
+            </span>
+            <h2 class="text-3xl sm:text-5xl font-black text-pastel-dark">Mari Membuat Sesuatu yang Berdampak!</h2>
+            <p class="text-xs sm:text-sm font-semibold text-slate-600 max-w-md mx-auto">
+                Terbuka untuk kesempatan magang, kolaborasi proyek, maupun jejaring profesional.
+            </p>
+
+            <div class="flex flex-wrap justify-center gap-3 pt-2">
+                <a href="mailto:example@gmail.com" class="px-6 py-3 rounded-2xl bg-pastel-dark text-white border-2 border-pastel-dark font-black text-xs shadow-[4px_4px_0px_0px_#FBCFE8] hover:translate-x-0.5 hover:translate-y-0.5 hover:shadow-none transition-all flex items-center gap-2">
+                    <i data-lucide="mail" class="w-4 h-4"></i> Send Email
+                </a>
+                <a href="https://www.linkedin.com/in/alya-fuji" target="_blank" class="px-6 py-3 rounded-2xl bg-pastel-green text-pastel-dark border-2 border-pastel-dark font-black text-xs shadow-[4px_4px_0px_0px_#1E293B] hover:translate-x-0.5 hover:translate-y-0.5 hover:shadow-none transition-all flex items-center gap-2">
+                    <img src="assets/linkedin.png" alt="LinkedIn" class="w-4 h-4 object-contain"> LinkedIn
+                </a>
+                <a href="https://github.com/alyafuji" target="_blank" class="px-6 py-3 rounded-2xl bg-pastel-pink text-pastel-dark border-2 border-pastel-dark font-black text-xs shadow-[4px_4px_0px_0px_#1E293B] hover:translate-x-0.5 hover:translate-y-0.5 hover:shadow-none transition-all flex items-center gap-2">
+                    <img src="assets/github.png" alt="GitHub" class="w-4 h-4 object-contain"> GitHub
+                </a>
+                <a href="https://instagram.com/alyafuji_" target="_blank" class="px-6 py-3 rounded-2xl bg-white text-pastel-dark border-2 border-pastel-dark font-black text-xs shadow-[4px_4px_0px_0px_#1E293B] hover:translate-x-0.5 hover:translate-y-0.5 hover:shadow-none transition-all flex items-center gap-2">
+                    <img src="assets/instagram.png" alt="Instagram" class="w-4 h-4 object-contain"> Instagram
+                </a>
+            </div>
+        </div>
+    </section>
+
+    
+    <footer class="py-6 border-t-2 border-pastel-dark bg-pastel-bg text-center text-xs font-black">
+        <p>© 2026 Alya • Information Systems UNNES</p>
+    </footer>
+
+    
+    <button id="back-to-top" class="fixed bottom-6 right-6 w-11 h-11 rounded-2xl bg-pastel-pink border-2 border-pastel-dark text-pastel-dark font-black flex items-center justify-center opacity-0 pointer-events-none transition-all shadow-[3px_3px_0px_0px_#1E293B] hover:translate-x-0.5 hover:translate-y-0.5 hover:shadow-none">
+        <img src="assets/arrow-up.png" alt="Back to Top" class="w-5 h-5 object-contain">
+    </button>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
